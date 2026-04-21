@@ -1,65 +1,110 @@
-import Image from "next/image";
+import WordCounter from "@/components/WordCounter";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="flex flex-1 flex-col">
+      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-8 sm:px-6 lg:px-8">
+        <h1 className="mb-2 text-3xl font-bold tracking-tight sm:text-4xl">
+          Word Counter
+        </h1>
+        <p className="mb-6 text-base" style={{ color: "var(--muted)" }}>
+          Count words, characters, sentences, paragraphs, and estimate reading
+          time instantly.
+        </p>
+
+        <WordCounter />
+
+        {/* AdSense Placeholder */}
+        <div
+          className="my-8 flex items-center justify-center rounded-xl border-2 border-dashed p-8 text-sm"
+          style={{ borderColor: "var(--card-border)", color: "var(--muted)" }}
+        >
+          Advertisement
+        </div>
+
+        {/* SEO Content */}
+        <article className="prose prose-slate dark:prose-invert mx-auto max-w-3xl mt-8">
+          <h2 className="text-2xl font-bold mb-4">
+            Why Word Count Matters
+          </h2>
+          <p className="mb-4 leading-relaxed" style={{ color: "var(--muted)" }}>
+            Whether you are writing a blog post, an academic essay, or a social
+            media update, knowing your word count is essential. Many platforms
+            enforce strict character limits, and search engines favor content
+            that meets certain length thresholds. A well-calibrated word count
+            helps you communicate your message effectively without overwhelming
+            or under-serving your audience. Our free word counter tool gives you
+            real-time feedback as you type, so you never have to guess.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+
+          <h2 className="text-2xl font-bold mb-4">
+            Social Media Character Limits
+          </h2>
+          <p className="mb-4 leading-relaxed" style={{ color: "var(--muted)" }}>
+            Every social media platform has its own character limit. Twitter (now
+            X) allows 280 characters per tweet, making brevity crucial.
+            Instagram captions can be up to 2,200 characters, giving you more
+            room for storytelling and hashtags. LinkedIn posts support up to
+            3,000 characters, ideal for professional insights and thought
+            leadership. Exceeding these limits means your content gets cut off or
+            rejected entirely. Use the social media limit tracker above to see
+            exactly how much space you have left for each platform before you
+            publish.
+          </p>
+
+          <h2 className="text-2xl font-bold mb-4">
+            SEO and Content Length
+          </h2>
+          <p className="mb-4 leading-relaxed" style={{ color: "var(--muted)" }}>
+            Search engine optimization depends partly on content length.
+            Research suggests that long-form articles of 1,500 to 2,500 words
+            tend to rank higher in search results because they provide
+            comprehensive coverage of a topic. However, quality always trumps
+            quantity. Thin content stuffed with keywords will hurt your rankings,
+            while well-structured, informative content earns backlinks and
+            engagement. Use the keyword density feature to make sure your most
+            important terms appear naturally throughout your text without
+            over-optimization.
+          </p>
+
+          <h2 className="text-2xl font-bold mb-4">
+            Reading Time and Audience Engagement
+          </h2>
+          <p className="mb-4 leading-relaxed" style={{ color: "var(--muted)" }}>
+            The average adult reads at about 200 words per minute and speaks at
+            roughly 130 words per minute. Knowing your estimated reading and
+            speaking time helps you plan presentations, podcast scripts, and
+            articles that fit your audience&apos;s attention span. Blog posts
+            that take 5 to 7 minutes to read tend to receive the most
+            engagement. For presentations and speeches, timing your content
+            ensures you stay within your allotted slot. This tool calculates
+            both metrics automatically so you can plan your content with
+            confidence.
+          </p>
+
+          <h2 className="text-2xl font-bold mb-4">
+            How to Use This Tool
+          </h2>
+          <p className="mb-4 leading-relaxed" style={{ color: "var(--muted)" }}>
+            Simply type or paste your text into the input area above. All
+            statistics update in real time as you type. The stats cards show your
+            word count, character count with and without spaces, sentence count,
+            paragraph count, and line count. Below the text area, you will find
+            the social media character limit tracker and the keyword density
+            table. Use the copy button to quickly copy your text to the
+            clipboard, or the clear button to start fresh. No data is sent to
+            any server. Everything runs entirely in your browser for complete
+            privacy.
+          </p>
+        </article>
       </main>
+
+      <footer
+        className="mt-auto border-t py-6 text-center text-sm"
+        style={{ borderColor: "var(--card-border)", color: "var(--muted)" }}
+      >
+        <p>&copy; {new Date().getFullYear()} Word Counter. Free online writing tool.</p>
+      </footer>
     </div>
   );
 }
